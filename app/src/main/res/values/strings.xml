@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Edge</string>
+
+    <!-- Tambahan untuk contentDescription -->
+    <string name="logo">App Logo</string>
+    <string name="bg_register">Background for Register Page</string>
+</resources>
